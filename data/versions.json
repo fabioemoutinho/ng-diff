@@ -426,13 +426,13 @@
   },
   {
     "angularMajor": 21,
-    "generatedAt": "2026-12-05",
+    "generatedAt": "2026-12-10",
     "deps": {
       "angular": {
         "version": "21.2.0"
       },
       "cli": {
-        "version": "21.2.32",
+        "version": "21.2.33",
         "supported": "^21.0.0"
       },
       "node": {
