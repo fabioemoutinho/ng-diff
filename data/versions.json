@@ -451,13 +451,13 @@
   },
   {
     "angularMajor": 22,
-    "generatedAt": "2026-11-19",
+    "generatedAt": "2026-12-10",
     "deps": {
       "angular": {
         "version": "22.3.0"
       },
       "cli": {
-        "version": "22.3.0",
+        "version": "22.3.1",
         "supported": "^22.0.0"
       },
       "node": {
